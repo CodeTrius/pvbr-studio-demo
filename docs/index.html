@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Apresentação pública do PVBR Studio, plataforma brasileira para estudos fotovoltaicos.">
+<title>PVBR Studio | Engenharia fotovoltaica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="shell nav"><a class="brand" href="#inicio">PVBR<span> Studio</span></a><nav aria-label="Navegação"><a href="#recursos">Recursos</a><a href="#exemplo">Exemplo</a><a href="#limites">Metodologia</a></nav></header>
+<main id="inicio" class="shell">
+<section class="hero"><div><p class="eyebrow">ENGENHARIA FOTOVOLTAICA · BRASIL</p><h1>Do recurso solar à análise de desempenho.</h1><p class="lead">Uma plataforma em desenvolvimento para dimensionamento, simulação energética, análise elétrica e avaliação econômica de sistemas fotovoltaicos.</p><a class="button" href="#recursos">Conhecer os recursos</a><a class="secondary" href="#exemplo">Ver exemplo didático</a></div><div class="flow" aria-label="Fluxo de estudo"><div><span>01</span><strong>Local e clima</strong><small>Recurso solar e condições ambientais</small></div><div><span>02</span><strong>Projeto elétrico</strong><small>Módulos, inversores e arranjos</small></div><div><span>03</span><strong>Simulação</strong><small>Energia, perdas e armazenamento</small></div><div><span>04</span><strong>Análise técnica</strong><small>Cenários, indicadores e relatório</small></div></div></section>
+<section id="recursos"><p class="eyebrow">ESCOPO</p><h2>Recursos da plataforma</h2><div class="grid">
+<article><h3>Clima e irradiância</h3><p>Integração de fontes meteorológicas, transposição de irradiância e rastreabilidade dos dados de entrada.</p></article>
+<article><h3>Dimensionamento elétrico</h3><p>Seleção de equipamentos, arranjos de strings, janelas MPPT e verificação de limites elétricos.</p></article>
+<article><h3>Geometria e sombreamento</h3><p>Orientações, estruturas fixas, trackers, bifacialidade e representação geométrica de obstáculos.</p></article>
+<article><h3>Simulação energética</h3><p>Modelagem intervalar, análise de perdas, comparação de variantes e resultados de geração.</p></article>
+<article><h3>Armazenamento e rede</h3><p>Estudos de autoconsumo, baterias, sistemas autônomos e restrições de conexão.</p></article>
+<article><h3>Economia e relatórios</h3><p>Indicadores de pré-viabilidade, cenários financeiros e documentação das premissas.</p></article>
+</div></section>
+<section id="exemplo" class="example"><div><p class="eyebrow">EXEMPLO DIDÁTICO · INDEPENDENTE</p><h2>Estimativa simplificada de energia</h2><p>Altere a potência nominal, a irradiação diária no plano dos módulos e o índice de desempenho assumido. O cálculo usa E = P × H × PR / Gref, com Gref = 1 kW/m².</p><p class="note">Não é o motor PVBR Studio. Não utiliza dados meteorológicos reais nem calcula temperatura, sombras, clipping ou perdas individualizadas. Não serve como previsão contratual.</p></div>
+<form id="estimate"><label>Potência nominal (kWp)<input id="power" type="number" value="10" min="0.1" max="100000" step="0.1" required></label><label>Irradiação diária no plano (kWh/m²/dia)<input id="irradiation" type="number" value="5" min="0" max="15" step="0.1" required></label><label>Índice de desempenho assumido (%)<input id="pr" type="number" value="80" min="0" max="100" step="1" required></label><button class="button" type="submit">Calcular estimativa</button><div class="output" aria-live="polite"><small>Energia diária estimada</small><output id="daily">40,0 kWh/dia</output><small id="annual">14.600 kWh/ano, supondo 365 dias iguais.</small></div></form></section>
+<section id="limites"><p class="eyebrow">TRANSPARÊNCIA</p><h2>Metodologia e estado de desenvolvimento</h2><p>O PVBR Studio é uma ferramenta de pré-viabilidade em desenvolvimento. Resultados dependem da qualidade das fontes climáticas, dos parâmetros dos equipamentos e das hipóteses de modelagem. Não se declara certificação independente nem equivalência integral com ferramentas comerciais.</p><p>Esta página é uma apresentação pública. O acesso a uma instância completa da aplicação será divulgado quando estiver disponível. O exemplo acima é independente e não reproduz os algoritmos internos.</p><a class="secondary" href="https://github.com/CodeTrius/pvbr-studio-demo">Repositório de apresentação</a></section>
+</main><footer class="shell"><strong>PVBR Studio</strong><span>Projeto de engenharia fotovoltaica · <a href="https://github.com/CodeTrius">CodeTrius</a></span></footer><script src="demo.js" defer></script>
+</body></html>
